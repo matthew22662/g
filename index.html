@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#061a45" />
+  <title>GlowUp AI — Glowy & API</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="blue-glow glow-one"></div>
+  <div class="blue-glow glow-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">
+      <span class="brand-mark">G</span>
+      <span>GlowUp <b>AI</b></span>
+    </a>
+    <nav>
+      <a href="#assistants">Помощники</a>
+      <a href="#directions">Категории</a>
+      <a href="#analysis">Разбор</a>
+      <a href="#dashboard">Кабинет</a>
+      <a href="#pricing">Тарифы</a>
+    </nav>
+    <button class="ghost-btn" id="openAuthBtn">Войти</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">Glowy + API</span>
+        <h1>Внешность, форма и ментальное здоровье — в одном приложении</h1>
+        <p>
+          Glowy помогает улучшать внешность, уход, стиль, осанку и спортивную форму.
+          API поддерживает ментальное здоровье, уверенность, привычки и внутренний баланс.
+        </p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="startBtn">Начать бесплатно</button>
+          <a class="text-link" href="#assistants">Познакомиться с помощниками →</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ Вход по телефону</span>
+          <span>✓ Личный кабинет</span>
+          <span>✓ Безопасная оплата</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone-shell">
+          <div class="phone-speaker"></div>
+          <div class="phone-screen">
+            <div class="mobile-head">
+              <span>GlowUp AI</span>
+              <span class="status-dot"></span>
+            </div>
+            <div class="mobile-assistants">
+              <div class="mini-helper glowy-mini"><b>G</b><span>Glowy</span></div>
+              <div class="mini-helper api-mini"><b>AI</b><span>API</span></div>
+            </div>
+            <div class="mobile-card">
+              <small>Сегодня</small>
+              <strong>Уход + осанка</strong>
+              <span>12 минут</span>
+              <div class="progress-bar"><i style="width:68%"></i></div>
+            </div>
+            <div class="mobile-card blue">
+              <small>Настроение</small>
+              <strong>Спокойный старт дня</strong>
+              <button>Начать</button>
+            </div>
+            <div class="mobile-nav"><span>⌂</span><span>✦</span><span>◎</span><span>☻</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="assistants">
+      <div class="section-heading">
+        <span class="eyebrow">Два AI-помощника</span>
+        <h2>Glowy и API</h2>
+        <p>Каждый помощник отвечает за своё направление и сопровождает пользователя внутри приложения.</p>
+      </div>
+
+      <div class="assistants-grid">
+        <article class="assistant-profile glowy-profile">
+          <div class="profile-top">
+            <div class="assistant-figure" id="glowyFigure">
+              <div class="figure-head"><span class="eye e1"></span><span class="eye e2"></span><span class="mouth"></span></div>
+              <div class="figure-body"><span>G</span></div>
+              <div class="figure-arm arm-left"></div><div class="figure-arm arm-right"></div>
+            </div>
+            <div>
+              <span class="assistant-type">ВНЕШНОСТЬ И ФОРМА</span>
+              <h3>Glowy</h3>
+              <p>Разбор внешности, уход, стиль, осанка и спортивная форма.</p>
+            </div>
+          </div>
+          <div class="assistant-actions">
+            <button class="success-btn" data-success="glowy">Удача</button>
+            <button class="retry-btn" data-retry="glowy">Неудача</button>
+            <button class="voice-btn" data-voice="glowy">🔊 Голос</button>
+          </div>
+          <div class="speech" id="glowySpeech">Давай усилим твои сильные стороны и соберём понятный план улучшений.</div>
+        </article>
+
+        <article class="assistant-profile api-profile">
+          <div class="profile-top">
+            <div class="assistant-figure api-figure" id="apiFigure">
+              <div class="figure-head"><span class="eye e1"></span><span class="eye e2"></span><span class="mouth"></span></div>
+              <div class="figure-body"><span>AI</span></div>
+              <div class="figure-arm arm-left"></div><div class="figure-arm arm-right"></div>
+            </div>
+            <div>
+              <span class="assistant-type">МЕНТАЛЬНОЕ ЗДОРОВЬЕ</span>
+              <h3>API</h3>
+              <p>Настроение, привычки, уверенность, сон и внутренний баланс.</p>
+            </div>
+          </div>
+          <div class="assistant-actions">
+            <button class="success-btn" data-success="api">Удача</button>
+            <button class="retry-btn" data-retry="api">Неудача</button>
+            <button class="voice-btn" data-voice="api">🔊 Голос</button>
+          </div>
+          <div class="speech" id="apiSpeech">Мы будем двигаться без давления: маленькие шаги, спокойный темп и заметный прогресс.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="directions">
+      <div class="section-heading">
+        <span class="eyebrow">Четыре категории</span>
+        <h2>Выбери направление и перейди в отдельный раздел</h2>
+        <p>Старый дизайн сохранён. Теперь каждая категория открывается как отдельная страница внутри GlowUp AI.</p>
+      </div>
+
+      <div class="categories-grid">
+        <a class="category-card" href="appearance.html">
+          <span class="category-icon">✦</span>
+          <span class="direction-number">01</span>
+          <h3>Внешность и стиль</h3>
+          <p>Разбор внешности, уход, кожа, волосы, образ и уверенная подача.</p>
+          <span class="category-link">Перейти в раздел →</span>
+        </a>
+
+        <a class="category-card" href="fitness.html">
+          <span class="category-icon">◒</span>
+          <span class="direction-number">02</span>
+          <h3>Фитнес и тело</h3>
+          <p>Тренировки, спортивная форма, осанка, энергия и отслеживание прогресса.</p>
+          <span class="category-link">Перейти в раздел →</span>
+        </a>
+
+        <a class="category-card" href="mental.html">
+          <span class="category-icon">◎</span>
+          <span class="direction-number">03</span>
+          <h3>Ментальное здоровье</h3>
+          <p>Настроение, стресс, уверенность, сон, дыхательные практики и баланс.</p>
+          <span class="category-link">Перейти в раздел →</span>
+        </a>
+
+        <a class="category-card" href="nutrition.html">
+          <span class="category-icon">◉</span>
+          <span class="direction-number">04</span>
+          <h3>Питание</h3>
+          <p>Персональный рацион, режим питания, вода, полезные привычки и цели.</p>
+          <span class="category-link">Перейти в раздел →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="analysis">
+      <div class="analysis-shell">
+        <div class="analysis-copy">
+          <span class="eyebrow">Главный акцент</span>
+          <h2>Персональный разбор внешности</h2>
+          <p>
+            Glowy анализирует фотографию, выделяет сильные стороны и формирует персональные рекомендации
+            по коже, волосам, стилю, осанке и спортивной форме.
+          </p>
+          <div class="analysis-tags">
+            <span>Лицо</span><span>Кожа</span><span>Волосы</span><span>Стиль</span><span>Осанка</span><span>Форма</span>
+          </div>
+          <button class="primary-btn" id="analysisBtn">Загрузить фото</button>
+        </div>
+
+        <div class="face-scan-card">
+          <div class="scan-grid"></div>
+          <div class="face-shape">
+            <div class="scan-eye left"></div><div class="scan-eye right"></div>
+            <div class="scan-nose"></div><div class="scan-mouth"></div>
+          </div>
+          <div class="scan-line"></div>
+          <span class="scan-label l1">Кожа</span>
+          <span class="scan-label l2">Пропорции</span>
+          <span class="scan-label l3">Стиль</span>
+          <div class="score-box"><small>Фокус недели</small><strong>Осанка + уход</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="dashboard">
+      <div class="dashboard-shell">
+        <div class="dashboard-head">
+          <div><span class="eyebrow">Личный кабинет</span><h2>Мой Glow Up</h2></div>
+          <span class="day-chip">День 6</span>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="today-card">
+            <span class="task-category">GLOWY · ВНЕШНОСТЬ</span>
+            <h3>Уход + осанка</h3>
+            <p>Утренний уход и 8 минут упражнений для плеч и спины.</p>
+            <div class="task-footer"><span>12 минут</span><button class="primary-btn small" id="completeTaskBtn">Выполнено</button></div>
+          </article>
+
+          <article class="today-card mental-card">
+            <span class="task-category">API · МЕНТАЛЬНОЕ ЗДОРОВЬЕ</span>
+            <h3>Спокойный старт дня</h3>
+            <p>Чек-ин настроения и дыхательная практика.</p>
+            <div class="task-footer"><span>5 минут</span><button class="ghost-btn small" id="mentalTaskBtn">Начать</button></div>
+          </article>
+
+          <article class="score-card">
+            <small>Общий прогресс</small>
+            <strong id="progressValue">68%</strong>
+            <div class="ring" id="progressRing"><span>6/9</span></div>
+          </article>
+
+          <article class="streak-card">
+            <small>Серия</small>
+            <strong><span id="streakValue">5</span> дней</strong>
+            <p>Glowy и API видят твой прогресс.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="section-heading">
+        <span class="eyebrow">Оплата и подписка</span>
+        <h2>Понятные тарифы</h2>
+        <p>Оплата банковской картой, через СБП или Apple Pay / Google Pay при поддержке платёжного провайдера.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="price-card">
+          <span class="price-label">БЕСПЛАТНО</span>
+          <h3>Старт</h3>
+          <div class="price">0 ₽</div>
+          <ul>
+            <li>Мини-разбор</li>
+            <li>3 задания</li>
+            <li>Базовый доступ к Glowy и API</li>
+          </ul>
+          <button class="ghost-btn full open-auth">Начать</button>
+        </article>
+
+        <article class="price-card featured">
+          <span class="price-label">ПОПУЛЯРНЫЙ</span>
+          <h3>GlowUp Plus</h3>
+          <div class="price">990 ₽ <small>/ месяц</small></div>
+          <ul>
+            <li>Полный разбор внешности</li>
+            <li>Планы по двум направлениям</li>
+            <li>Личный кабинет и прогресс</li>
+            <li>Голос Glowy и API</li>
+          </ul>
+          <button class="primary-btn full buy-btn" data-plan="GlowUp Plus" data-price="990">Оплатить</button>
+        </article>
+
+        <article class="price-card">
+          <span class="price-label">МАКСИМУМ</span>
+          <h3>GlowUp Pro</h3>
+          <div class="price">1 990 ₽ <small>/ месяц</small></div>
+          <ul>
+            <li>Всё из Plus</li>
+            <li>Расширенный анализ фото</li>
+            <li>Еженедельное обновление плана</li>
+            <li>Приоритетные рекомендации</li>
+          </ul>
+          <button class="primary-btn full buy-btn" data-plan="GlowUp Pro" data-price="1990">Оплатить</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div><span class="eyebrow">Glowy + API</span><h2>Улучшай внешность, форму и внутреннее состояние в одном приложении</h2></div>
+      <button class="primary-btn" id="ctaBtn">Создать аккаунт</button>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#home"><span class="brand-mark">G</span><span>GlowUp <b>AI</b></span></a>
+    <p>Развлекательный инструмент самопознания и формирования полезных привычек.</p>
+    <span>© 2026 GlowUp AI</span>
+  </footer>
+
+  <div class="modal" id="authModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close>×</button>
+      <span class="eyebrow">Вход по телефону</span>
+      <h2>Создать аккаунт</h2>
+      <label>Номер телефона
+        <input type="tel" id="phoneInput" placeholder="+7 900 000-00-00">
+      </label>
+      <button class="primary-btn full" id="sendCodeBtn">Получить код</button>
+      <div class="code-step" id="codeStep">
+        <label>Код из SMS
+          <input type="text" maxlength="6" id="codeInput" placeholder="123456">
+        </label>
+        <button class="success-btn full" id="confirmCodeBtn">Подтвердить</button>
+      </div>
+      <p class="small-note">Демо: SMS не отправляется. Введите любой шестизначный код.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="paymentModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-payment></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close-payment>×</button>
+      <span class="eyebrow">Безопасная оплата</span>
+      <h2 id="paymentTitle">Оплата тарифа</h2>
+      <div class="payment-tabs">
+        <button class="pay-tab active" data-pay="card">Карта</button>
+        <button class="pay-tab" data-pay="sbp">СБП</button>
+      </div>
+      <div class="pay-pane active" id="cardPane">
+        <label>Номер карты<input type="text" placeholder="0000 0000 0000 0000"></label>
+        <div class="pay-row">
+          <label>Срок<input type="text" placeholder="MM/YY"></label>
+          <label>CVC<input type="password" placeholder="123"></label>
+        </div>
+      </div>
+      <div class="pay-pane" id="sbpPane">
+        <div class="qr-demo">СБП</div>
+        <p>В реальном приложении здесь появится QR-код банка.</p>
+      </div>
+      <button class="primary-btn full" id="payNowBtn">Оплатить</button>
+      <p class="small-note">Это демонстрационный интерфейс. Реальное списание не производится.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="photoModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-photo></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close-photo>×</button>
+      <span class="eyebrow">Разбор внешности</span>
+      <h2>Загрузить фотографию</h2>
+      <label class="upload-zone">
+        <input type="file" id="photoInput" accept="image/*">
+        <span>＋</span><strong>Выбрать фото</strong><small>JPG, PNG или WEBP</small>
+        <img id="photoPreview" alt="Предпросмотр">
+      </label>
+      <button class="primary-btn full" id="analyzePhotoBtn">Запустить демо-разбор</button>
+      <div class="photo-result" id="photoResult">
+        <h3>Первые рекомендации</h3>
+        <p>Фокус: осанка, базовый уход и один акцент в стиле.</p>
+      </div>
+    </div>
+  </div>
+
+  <audio id="assistantAudio" preload="auto"></audio>
+  <script src="app.js"></script>
+</body>
+</html>

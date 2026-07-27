@@ -1,0 +1,11 @@
+services:
+  glowup-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: glowup-ai
+    ports:
+      - "8080:3000"
+    env_file:
+      - .env
+    restart: unless-stopped
